@@ -231,7 +231,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['Name'] !== null?String('<div style="color: #e31a1c; font-size: 30pt; font-family: \'Open Sans\', sans-serif;">' + layer.feature.properties['Name']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_Vastuualueet_1'});
+            layer.bindTooltip((layer.feature.properties['Name'] !== null?String('<div style="color: #e31a1c; font-size: 20pt; font-weight: bold; font-family: \'Open Sans\', sans-serif;">' + layer.feature.properties['Name']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_Vastuualueet_1'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
