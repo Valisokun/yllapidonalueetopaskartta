@@ -14,8 +14,8 @@
         <link rel="stylesheet" href="./custom_code/custom.css">
         <style>
         #map {
-            width: 2242px;
-            height: 1245px;
+            width: 1602px;
+            height: 885px;
         }
         </style>
         <title>Kuntec ylläpidon vastuualueet</title>
@@ -39,7 +39,7 @@
         <script>
         var map = L.map('map', {
             zoomControl:false, maxZoom:28, minZoom:1
-        }).fitBounds([[60.34964021791009,22.007192751190143],[60.479564542847235,22.44271964265203]]);
+        }).fitBounds([[60.32443214850597,21.91428643895778],[60.50737389314519,22.530392997525848]]);
         var hash = new L.Hash(map);
         map.attributionControl.setPrefix('<a href="https://github.com/qgis2web/qgis2web" target="_blank">qgis2web</a> &middot; <a href="https://leafletjs.com" title="A JS library for interactive maps">Leaflet</a> &middot; <a href="https://qgis.org">QGIS</a>');
         var autolinker = new Autolinker({truncate: {length: 30, location: 'smart'}});
